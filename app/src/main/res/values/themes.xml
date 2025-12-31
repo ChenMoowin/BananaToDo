@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.香蕉TODO" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/banana_primary</item>
+        <item name="colorPrimaryVariant">@color/banana_primary_dark</item>
+        <item name="colorOnPrimary">@color/black</item> <!-- 黄色背景黑色字 -->
+        <item name="android:statusBarColor">@color/banana_primary_dark</item>
+    </style>
+    <style name="Theme.香蕉TODO" parent="Base.Theme.香蕉TODO" />
+</resources>
