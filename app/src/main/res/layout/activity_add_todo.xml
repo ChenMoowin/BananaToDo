@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="添加新任务"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginBottom="24dp"/>
+
+    <EditText
+        android:id="@+id/etContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="请输入要做的事情..."
+        android:minHeight="48dp"
+        android:background="@android:color/white"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- 新增：时间选择部分 -->
+    <Button
+        android:id="@+id/btnSetTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="设置提醒时间 ⏰"
+        android:backgroundTint="#FF9800"/>
+
+    <TextView
+        android:id="@+id/tvTimeResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="未设置提醒"
+        android:textColor="#666"
+        android:layout_marginBottom="24dp"
+        android:layout_marginTop="8dp"/>
+
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="保存任务"
+        android:backgroundTint="#FFEB3B"
+        android:textColor="@color/black"/>
+
+</LinearLayout>
