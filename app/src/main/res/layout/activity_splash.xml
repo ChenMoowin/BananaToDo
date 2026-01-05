@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/banana_primary"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <!-- 这里的src可以使用内置图标或你添加的图片 -->
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@android:drawable/ic_menu_edit"
+        android:contentDescription="Logo"
+        android:tint="@color/banana_accent"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="香蕉TODO"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@color/banana_accent"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="姓名：陈浩然\n学号：202318120224"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:layout_marginTop="32dp"/>
+</LinearLayout>
